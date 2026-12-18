@@ -1,6 +1,6 @@
 ## bunty
 
-ultrasonic obstacle avoiding car built on a premade 2WD chassis.
+ultrasonic obstacle avoiding car built on a premade 4(using only 2 of them)WD chassis.
 
 uses a non-blocking `millis()` state machine (`bunty.ino`) with a servo-mounted ultrasonic sensor to slow down smoothly, scan left and right, and steer around obstacles without stalling the main loop.
 
